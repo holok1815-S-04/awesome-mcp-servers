@@ -579,5 +579,6 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[mcp-framework](https://github.com/QuantGeekDev/mcp-framework)** - Fast and elegant Typescript framework for building MCP servers
 - **[MCP Plexus](https://github.com/super-i-tech/mcp_plexus)**: A secure, **multi-tenant** Python MCP server framework built to integrate easily with external services via OAuth 2.1, offering scalable and robust solutions for managing complex AI applications.
 - **[oatpp-mcp](https://github.com/oatpp/oatpp-mcp)** - Anthropic's Model Context Protocol implementation for Oat++
-- **[centralmind/gateway](https://github.com/centralmind/gateway)** - CLI that generates MCP tools based on your Database schema and data using AI and host as REST, MCP or MCP-SSE server
+- **[centralmind/gateway](https://github.com/centralmind/gateway)
+- **[openapi-to-mcp-server-compiler](https://github.com/holok1815-S-04/openapi-to-mcp-server-compiler)** - Zero-dependency Node.js/TypeScript tool and interactive browser playground for compiling OpenAPI 3.0 / Swagger specs into MCP JSON-RPC 2.0 tool schemas and servers** - CLI that generates MCP tools based on your Database schema and data using AI and host as REST, MCP or MCP-SSE server
 - **[ToolHive](https://github.com/Stacklok/toolhive)** - A lightweight utility designed to simplify the deployment and management of MCP servers, ensuring ease of use, consistency, and security through containerization
